@@ -1,7 +1,8 @@
 class Main  {
 
+
     static void main() {
-       Loops.usingLoops();
+       Lists.addToList();
     }
 
 }
